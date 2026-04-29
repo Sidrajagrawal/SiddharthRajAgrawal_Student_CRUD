@@ -1,0 +1,30 @@
+@baseUrl = http://localhost:8080
+
+### Create student
+POST {{baseUrl}}/students
+Content-Type: application/json
+
+{
+  "name": "David Miller",
+  "email": "david.miller@example.com",
+  "course": "Data Engineering"
+}
+
+### Get all students with pagination and sorting
+GET {{baseUrl}}/students?page=0&size=10&sortBy=name&sortDirection=asc
+
+### Get student by id
+GET {{baseUrl}}/students/1
+
+### Update student
+PUT {{baseUrl}}/students/1
+Content-Type: application/json
+
+{
+  "name": "David Miller",
+  "email": "david.miller.updated@example.com",
+  "course": "Cloud Computing"
+}
+
+### Delete student
+DELETE {{baseUrl}}/students/1
